@@ -1,9 +1,9 @@
-# Keycloak Node.js Adapter
+# [ARCHIVED] Keycloak Node.js Adapter
 
 [![CI](https://github.com/keycloak/keycloak-nodejs-connect/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/keycloak/keycloak-nodejs-connect/actions/workflows/main.yml)
 
 > **Warning**
-> This package is deprecated and will be removed in the future. We will shortly provide more details on removal date, and recommended alternatives.
+> The Keycloak Node.js Adapter is no longer supported. The repository is archived and there will be no further releases of the package.
 
 Keycloak is an Open Source Identity and Access Management solution for modern Applications and Services.
 
